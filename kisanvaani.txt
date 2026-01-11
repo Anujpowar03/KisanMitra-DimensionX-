@@ -1,0 +1,29 @@
+kisanvaani/
+│
+├── backend/
+│   ├── index.js
+│   ├── dialogflow.js
+│   ├── vertex.js
+│   ├── sms.js
+│   ├── voice.js
+│   ├── package.json
+│   └── .env
+│
+├── dialogflow/
+│   ├── intents.md
+│   ├── entities.md
+│   └── flow-design.md
+│
+├── firebase/
+│   ├── firestore.rules
+│   └── schema.json
+│
+├── ivr/
+│   └── ivr-flow.md
+│
+├── demo/
+│   ├── sample-call-script.txt
+│   └── screenshots.md
+│
+├── README.md
+└── architecture.md
